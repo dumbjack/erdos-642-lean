@@ -85,7 +85,7 @@ Or step by step:
 ```bash
 lake exe cache get
 lake build
-lake env leanchecker --fresh Main
+lake env leanchecker --fresh Erdos642
 python3 audit.py
 ```
 

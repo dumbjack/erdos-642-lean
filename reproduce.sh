@@ -13,8 +13,8 @@ echo "[2/4] Building project..."
 lake build
 
 echo ""
-echo "[3/4] Running independent kernel check (leanchecker --fresh Main)..."
-lake env leanchecker --fresh Main
+echo "[3/4] Running independent kernel check (leanchecker --fresh Erdos642)..."
+lake env leanchecker --fresh Erdos642
 
 echo ""
 echo "[4/4] Running automated audit (audit.py)..."

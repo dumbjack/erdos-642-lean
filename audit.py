@@ -179,10 +179,10 @@ def check_axioms(build_output: str) -> list[str]:
 
 
 def check_leanchecker() -> list[str]:
-    proc = run_cmd(["lake", "env", "leanchecker", "--fresh", "Main"])
+    proc = run_cmd(["lake", "env", "leanchecker", "--fresh", "Erdos642"])
     if proc.returncode != 0:
         tail = ((proc.stdout or "") + (proc.stderr or "")).strip()[-500:]
-        return [f"`lake env leanchecker --fresh Main` failed (exit {proc.returncode}): {tail}"]
+        return [f"`lake env leanchecker --fresh Erdos642` failed (exit {proc.returncode}): {tail}"]
     return []
 
 
@@ -218,7 +218,7 @@ def main() -> int:
         if lc_failures:
             all_failures.extend(lc_failures)
         else:
-            print("[PASS] lake env leanchecker --fresh Main exited 0")
+            print("[PASS] lake env leanchecker --fresh Erdos642 exited 0")
 
     if all_failures:
         print("\nAUDIT FAILED:")
