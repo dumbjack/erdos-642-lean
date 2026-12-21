@@ -1,8 +1,12 @@
 # Erdős Problem #642 — Lean 4 Formalization (JSP-000522)
 
-> **AI-led Formalization / AI 主导形式化**:
-> This repository is an **AI-led Lean 4.36.0 formalization** of the disproof of **Erdős Problem #642** (**Justin Sun Prize `JSP-000522`**), developed and verified by an AI system under human supervision.
-> 本仓库是由 AI 主导（人工监督）完成的 **Erdős 问题 #642**（Justin Sun Prize `JSP-000522`）反证的 **Lean 4.36.0** 形式化验证项目。
+**Human-directed project · AI-generated Lean proofs**
+
+Hong Haomiao (洪浩淼, [@dumbjack](https://github.com/dumbjack)) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget.
+
+AI agents generated the Lean proofs for this formalization of Xiaolin Wang’s disproof. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof.
+
+**项目分工**　洪浩淼（Hong Haomiao）负责选题、制定研究优先级标准、组织多智能体协作、提供算力和模型预算，并维护仓库。新增的 Lean 证明由 AI 生成。维护者依据机器核验结果报告进展，未独立审阅数学论证，也不声称理解完整证明。
 
 ## Overview / 概述
 
@@ -18,7 +22,7 @@
 - **Problem Reference:** [erdosproblems.com/642](https://www.erdosproblems.com/642)
 - **Formal Statement Alignment:** `Targets.lean` matches the exact definitions and statement from [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures) (`FormalConjectures/ErdosProblems/642.lean`).
 - **Prior Independent Formalization:** An independent Lean 4 disproof of Erdős #642 was previously published at [`shubhamphal/erdos-642`](https://github.com/shubhamphal/erdos-642) (Dec 5, 2026). This repository is an independent formalization specifically of Xiaolin Wang's inverse-Ackermann construction (`arXiv:2612.28629`, Section 5).
-- **Formalization:** **AI-led / AI 主导**, Lean `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+- **Formalization:** **AI-generated Lean proofs / AI 生成 Lean 证明**, Lean `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
 
 ## Exact Theorem Statement / 形式化定理陈述
 
