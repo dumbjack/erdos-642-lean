@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos642Registry.erdos_642_disproof"
+  ],
+  "definition_names": [
+    "Erdos642Registry.CyclesHaveMoreVerticesThanChords",
+    "Erdos642Registry.maxEdges"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

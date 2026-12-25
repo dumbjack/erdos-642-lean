@@ -1,4 +1,8 @@
-import Erdos642
+module
+
+public import Erdos642
+
+@[expose] public section
 
 #check (Erdos642.erdos_642_disproof : Erdos642.TargetStatement)
 #print axioms Erdos642.erdos_642_disproof

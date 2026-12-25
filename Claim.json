@@ -1,0 +1,7 @@
+{
+  "project": "JSP-000522",
+  "last_updated_utc": "2026-12-19T01:16:00Z",
+  "active_task": null,
+  "released": true,
+  "checkpoint": "T00 VERIFIED (Targets.lean, Erdos642/Sparsity.lean); T01 and T02 READY on lean-dev"
+}

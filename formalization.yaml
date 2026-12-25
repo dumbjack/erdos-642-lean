@@ -1,0 +1,75 @@
+version: "v0.4"
+
+project:
+  name: "Erdős Problem #642: Disproof of Linear Edge Bound for Graphs Whose Cycles Have More Vertices than Chords"
+  description: >-
+    Unconditional Lean 4.36.0 formalization disproving Erdős Problem #642
+    (JSP-000522 / FormalConjectures/ErdosProblems/642.lean), proving that the
+    maximum number f(n) of edges in an n-vertex simple graph in which every
+    cycle has strictly more vertices than chords is not O(n), following
+    Xiaolin Wang (arXiv:2612.28629, Section 5).
+  authors:
+    - "洪浩淼 (Hong Haomiao)"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "洪浩淼 (Hong Haomiao)"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C35", "05C38"]
+
+sources:
+  - title: "Cycles with many chords: an inverse Ackermann bound"
+    authors:
+      - "Xiaolin Wang"
+    id: "https://arxiv.org/abs/2612.28629"
+    type: "paper"
+    location: "https://arxiv.org/abs/2612.28629"
+    relationship: "formalizes"
+    note: "Formalizes the Section 5 disproof of f(n) = O(n) via double-sparsity invariants and recursive random matching constructions."
+    author_endorsement: "not-contacted"
+  - title: "Erdős Problem #642"
+    location: "https://www.erdosproblems.com/642"
+    type: "web post"
+    relationship: "background"
+    note: "Original Erdős problem statement asking whether f(n) = O(n)."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/642.lean"
+    relationship: "adapts"
+    note: "Matches CyclesHaveMoreVerticesThanChords, maxEdges, and the negation of erdos_642."
+
+status:
+  scope: >-
+    Unconditionally proves ¬ ((fun n : ℕ => (maxEdges n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ)))
+    using only standard Lean axioms. Does not formalize the sharp inverse-Ackermann asymptotic.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini"]
+      framework: "multi-agent Lean 4 Prove2Me blueprint workflow"
+      tool_setup: "AI-generated Lean 4.36.0 formalization verified with lake build, #print axioms, and Palomar Comparator."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) coordinated the automation workflow and serves as project maintainer. AI agents generated the Lean 4 proofs. Credit for the underlying mathematical proof belongs to Xiaolin Wang. No independent human mathematical review is claimed."
+
+fidelity:
+  divergences: "Proves the negation of erdos_642 in FormalConjectures/ErdosProblems/642.lean using identical definitions."
+
+review:
+  status: "Machine-checked; no independent human mathematical review claimed"
+  reviewers:
+    - "洪浩淼 (Hong Haomiao)"
+  notes: "Verified zero sorrys and strictly standard axioms [propext, Classical.choice, Quot.sound]."
+
+alignment:
+  namespace: "Erdos642Registry"
+  statements:
+    - source: "Erdos642.erdos_642 (disproof)"
+      lean: "Erdos642Registry.erdos_642_disproof"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: "Paul Erdős, Xiaolin Wang, Formal Conjectures authors, Lean and Mathlib contributors."

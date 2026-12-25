@@ -1,6 +1,6 @@
 name = "erdos-642-lean"
 version = "0.1.0"
-defaultTargets = ["Targets", "Erdos642"]
+defaultTargets = ["Challenge", "Solution", "Targets", "Erdos642"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -17,3 +17,9 @@ name = "Targets"
 
 [[lean_lib]]
 name = "Erdos642"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

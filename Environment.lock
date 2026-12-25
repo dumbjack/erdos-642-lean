@@ -1,0 +1,4 @@
+toolchain=leanprover/lean4:v4.36.0
+mathlib_rev=fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+host=lean-dev
+workspace=/home/g4dumbjack/work/jsp522-erdos642-lean
