@@ -35,6 +35,9 @@ sources:
     note: "Original Erdős problem statement asking whether f(n) = O(n)."
 
 related_formalizations:
+  - id: "https://github.com/shubhamphal/erdos-642/tree/c5de51e822b34a7128a7620ee8d7655c32449dd3"
+    relationship: independent
+    note: "Earlier independent disproof of the same bound. This project follows the construction of Xiaolin Wang in Section 5."
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/642.lean"
     relationship: "adapts"
     note: "Matches CyclesHaveMoreVerticesThanChords, maxEdges, and the negation of erdos_642."
@@ -62,7 +65,7 @@ review:
   status: "Machine-checked; no independent human mathematical review claimed"
   reviewers:
     - "洪浩淼 (Hong Haomiao)"
-  notes: "Verified zero sorrys and strictly standard axioms [propext, Classical.choice, Quot.sound]."
+  notes: "The verified solution uses only propext, Classical.choice and Quot.sound. The statement in Challenge.lean intentionally ends with sorry."
 
 alignment:
   namespace: "Erdos642Registry"

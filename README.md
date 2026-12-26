@@ -72,7 +72,7 @@ Erdos642.erdos_642_disproof : Erdos642.TargetStatement
 - **Toolchain:** `leanprover/lean4:v4.36.0`
 - **Mathlib commit:** `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
 - **Standard axioms only:** `[propext, Classical.choice, Quot.sound]`
-- **Zero placeholders:** No `sorry`, `admit`, `axiom`, `unsafe`, `implemented_by`, `extern`, or `native_decide`.
+- **Solution only:** The statement in `Challenge.lean` intentionally uses `sorry`. The checked solution contains no `sorry`, `admit`, `axiom`, `unsafe`, `implemented_by`, `extern`, or `native_decide`.
 
 Run locally:
 
